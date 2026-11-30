@@ -236,3 +236,7 @@ The proposal is suitable for institutional study and evidence development; it mu
 Project authorship and attribution: **Aly Hussein Zopair (علي حسين زبير ALY HUSSEIN ZOPAIR)**.
 
 GitHub history is a supporting digital provenance record, not a legal registration certificate. Third-party fonts, logos, datasets, source materials, and open-source components remain subject to their own rights and licenses.
+
+---
+
+**Ownership certificate:** [ZOP-2026-019](https://zopair.github.io/product-ownership/certificate.html?no=ZOP-2026-019) — this work is recorded in the public ownership register at <https://zopair.github.io/product-ownership/>.
